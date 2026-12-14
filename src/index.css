@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+body {
+  background: radial-gradient(at top left, #1e1b4b, transparent 55%),
+    radial-gradient(at bottom right, #042f2e, transparent 55%), #09090f;
+  background-attachment: fixed;
+  color: #e2e8f0;
+  color-scheme: dark;
+}
+
+.bg-white { background-color: #15151f; }
+.bg-teal-50 { background-color: #12302d; }
+.bg-red-50 { background-color: #331b1b; }
+.bg-teal-800 { background: linear-gradient(90deg, #4f46e5, #0f766e); }
+.bg-amber-50 { background: linear-gradient(150deg, #312e81, #15151f 70%); }
+
+.border-slate-200, .border-slate-300 { border-color: #2a2a3d; }
+.border-amber-200 { border-color: #6366f1; }
+
+.text-slate-500, .text-slate-600 { color: #a5a9c0; }
+.text-slate-900, .text-teal-900, .text-teal-950 { color: #f1f5f9; }
+.text-red-700, .text-red-800 { color: #fca5a5; }
+
+.hover\:bg-slate-100:hover { background-color: #25253a; }
